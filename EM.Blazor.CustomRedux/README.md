@@ -1,6 +1,6 @@
-# Blazor.CustomRedux
+# EM.Blazor.CustomRedux
 
-`Blazor.CustomRedux` packages a reusable immutable Redux-style store for Blazor with:
+`EM.Blazor.CustomRedux` packages a reusable immutable Redux-style store for Blazor with:
 
 - typed actions and reducers
 - Rx.NET-powered observable state updates and effects
@@ -10,13 +10,13 @@
 ## Install
 
 ```powershell
-dotnet add package Blazor.CustomRedux
+dotnet add package EM.Blazor.CustomRedux
 ```
 
 ## Register a store
 
 ```csharp
-using Blazor.CustomRedux.Store;
+using EM.Blazor.CustomRedux.Store;
 
 builder.Services.AddCustomReduxStore<TodoState, TodoReducer>(options =>
 {
@@ -30,8 +30,8 @@ Register additional effects with DI by implementing `IReduxStoreEffect<TState>` 
 ## Use in components
 
 ```razor
-@using Blazor.CustomRedux.Components
-@using Blazor.CustomRedux.Store
+@using EM.Blazor.CustomRedux.Components
+@using EM.Blazor.CustomRedux.Store
 
 <ReduxStoreBootstrapper TState="TodoState" />
 <ReduxDebugPanel TState="TodoState" />
@@ -46,6 +46,6 @@ Inject the store anywhere:
 ## Pack and publish
 
 ```powershell
-dotnet pack .\Blazor.CustomRedux\Blazor.CustomRedux.csproj -c Release
-dotnet nuget push .\Blazor.CustomRedux\bin\Release\Blazor.CustomRedux.1.0.0.nupkg --source https://api.nuget.org/v3/index.json
+dotnet pack .\EM.Blazor.CustomRedux\EM.Blazor.CustomRedux.csproj -c Release
+dotnet nuget push .\EM.Blazor.CustomRedux\bin\Release\EM.Blazor.CustomRedux.2.0.0.nupkg --source https://api.nuget.org/v3/index.json
 ```
