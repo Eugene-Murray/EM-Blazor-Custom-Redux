@@ -9,6 +9,7 @@
     <Authors>Eugene Murray</Authors>
     <Description>Reusable immutable Redux-style store, effects, localStorage persistence, and debug components for Blazor.</Description>
     <PackageTags>blazor;redux;rx;state-management;localstorage</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);1591</NoWarn>
