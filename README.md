@@ -1,8 +1,10 @@
-# EM-Blazor-Custom-Redux
+# EM.Blazor-Custom-Redux
 
 Immutable Redux-style state with Rx.NET effects and browser persistence
 
-<img width="1148" height="631" alt="image" src="https://github.com/user-attachments/assets/19d9be18-0158-4a5d-a981-16ad1d7888ab" />
+Shared immutable todo state across multiple components
+<img width="1193" height="664" alt="image" src="https://github.com/user-attachments/assets/4f65ad35-e9eb-4f4d-9b6c-8a1cc9c4306d" />
 
+Store
 <img width="988" height="637" alt="image" src="https://github.com/user-attachments/assets/5b360fb0-556e-4c5f-84f7-e38dd7c20333" />
 
